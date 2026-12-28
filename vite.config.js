@@ -1,1 +1,6 @@
-export default { esbuild: { jsx: 'automatic' }, server: { proxy: { '/api': 'http://localhost:3001' } } };
+export default {
+  base: '/phone-website/',
+  esbuild: {
+    jsx: 'automatic'
+  }
+};
